@@ -4,31 +4,20 @@ const nameText = document.getElementById("nameText");
 nameText.innerHTML = "Rock Papper, Scissors";
 
 nameText.style.color = "blue";
-// Create the score variable
-let score = 0;
-// Function to increase the score
-function increaseBy(inputNumber) {
-  score = score + inputNumber;
-}
-// Function to update the score on the page
-function updateScore() {
-  const text = document.getElementById("text");
-  text.innerHTML = score
-}
+// Create the win, lose and Draw variable
+
+// Function to increase the seperates variables
+
+// Function to update the seperates variables on the page
+
 
 //Core Variables
 let entries = [];
 
 // Find the button
-const button0 = document.getElementById("button0");
 const SaveButton = document.getElementById("SaveButton");
 // Listen for button clicks
-button0.addEventListener("click", () => {
-  increaseBy(1);
 
-  updateScore();
-
-});
 let textInput = document.getElementById("textInput");
 
 textInput.addEventListener("focusout", () => {
@@ -51,13 +40,13 @@ textInput.addEventListener("focusout", () => {
 console.log(checkinput(textInput.value))
 
 //Functions
-function checkinput(personnummer) {
-  if (personnummer.length === 10 || personnummer.length === 12) {
+function checkinput(choice) {
+  if (choice.length === 4 || choice.length === 5 || choice.length === 8) {
     return true;
   } else {
     return false;
   }
-  return personnummer.length === 10;
+  return choice.length === 10;
 }
 function storeInput() {
   entries.push(textInput.value);
